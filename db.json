@@ -1,0 +1,29 @@
+{
+  "users": [
+    {
+      "name": "Prakash N",
+      "email": "prakashnaik112001@gmail.com",
+      "mobile": "0987654321",
+      "department": "CSE",
+      "course": "JFS",
+      "id": "tVMldITo60Q"
+    },
+    {
+      "name": "Prakash N",
+      "email": "prakashnaik112001@gmail.com",
+      "mobile": "0987654321",
+      "department": "CSE",
+      "course": "JFS",
+      "id": "zib0f1kmj94"
+    },
+    {
+      "name": "vishu",
+      "email": "vishu@gmail.com",
+      "mobile": "0011223344",
+      "department": "ECE",
+      "course": "PFS",
+      "id": "nw7rB0bPxTU"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
